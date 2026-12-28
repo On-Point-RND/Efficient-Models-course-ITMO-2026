@@ -96,8 +96,6 @@
 
 - Вычислительная эффективность механизмов внимания  
   [GitHub](<https://github.com/marijanbjc/attention-mechanisms>) · [Презентация](<https://disk.yandex.ru/i/Svvt_G_VdDrQ1Q>) · [Отчёт](<https://disk.yandex.ru/i/e9UGMvx38zILEg>)
-- Полное, линейное и рекуррентное внимание  
-  Ссылки на материалы не указаны.
 - [GitHub](<https://github.com/catfr0g/compare-attentions/tree/master>) · [Презентация](<https://github.com/catfr0g/compare-attentions/blob/master/final_reports/eff-nn-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82.pdf>) · [Отчёт](<https://github.com/catfr0g/compare-attentions/blob/master/final_reports/report.md>)
 - [GitHub](<https://github.com/DevDenus/EffDL_AttentionBenchmark>) · [Презентация](<https://docs.google.com/presentation/d/1pdEIQn_4hXcNd-p3nZAkfImuCqpcpCQg/edit?usp=sharing&ouid=111877879238058475587&rtpof=true&sd=true>) · [Отчёт](<https://drive.google.com/file/d/1E7xhlHgHmGC86dkjGcVP-6kCWsZKLeP7/view?usp=sharing>)
 - [GitHub](<https://github.com/FD-AX/attention-benchmarks>) · [Презентация](<https://github.com/FD-AX/attention-defense/blob/main/presentation.pdf>) · [Отчёт](<https://github.com/FD-AX/attention-defense/blob/main/report.pdf>)
