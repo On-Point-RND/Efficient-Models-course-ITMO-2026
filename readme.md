@@ -102,8 +102,6 @@
 
 - Вычислительная эффективность механизмов внимания  
   [GitHub](<https://github.com/marijanbjc/attention-mechanisms>) · [Презентация](<https://disk.yandex.ru/i/Svvt_G_VdDrQ1Q>) · [Отчёт](<https://disk.yandex.ru/i/e9UGMvx38zILEg>)
-- Сравнение полного, линейного и рекуррентного внимания  
-  Ссылки на материалы не указаны.
 - Compare Attention — эксперименты с механизмами внимания в PyTorch  
   [GitHub](<https://github.com/catfr0g/compare-attentions/tree/master>) · [Презентация](<https://github.com/catfr0g/compare-attentions/blob/master/final_reports/eff-nn-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82.pdf>) · [Отчёт](<https://github.com/catfr0g/compare-attentions/blob/master/final_reports/report.md>)
 - Сравнение механизмов смешивания токенов по скорости, памяти и качеству  
